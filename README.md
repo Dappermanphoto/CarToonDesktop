@@ -7,6 +7,13 @@ Bluetooth, without the phone.
 
 ![The Live page: a speedometer, a tachometer and a tile for every sensor](https://github.com/user-attachments/assets/59193569-61bb-4a7a-a72d-5d4cad0572a2)
 
+## The CarToon family
+
+| App | Runs on | What it does |
+|---|---|---|
+| [**CarToon**](https://github.com/Dappermanphoto/CarToon) | Android phone and Android Auto | Music, video, lyrics and live car data in the car |
+| **CarToon Desktop** (this one) | Windows | Opens the drives CarToon records as graphs, gauges and a route map, and can read the car live |
+
 ## Download
 
 1. Download [CarToonDesktop-v0.3.1.zip](https://github.com/Dappermanphoto/CarToonDesktop/raw/main/CarToonDesktop-v0.3.1.zip).
